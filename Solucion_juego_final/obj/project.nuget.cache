@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "D8QjpvT3KVg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mauro\\OneDrive\\Escritorio\\Solucion_juego_final\\Solucion_juego_final.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mauro\\.nuget\\packages\\raylib-cs\\7.0.1\\raylib-cs.7.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
